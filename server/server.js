@@ -1,0 +1,1 @@
+// This will be the main entry point for your backend. This file will set up your Express server and contain the code to connect to your MongoDB database using the connection string from your .env file.
